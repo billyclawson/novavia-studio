@@ -1,0 +1,53 @@
+/* Shared reading rhythm and camera-album navigation. */
+.rc .trail{display:flex;gap:12px 24px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:clamp(32px,4.5vw,72px);font-size:15px;color:var(--sub)}
+.rc .trail ol{display:flex;gap:8px 12px;flex-wrap:wrap;list-style:none;padding:0;margin:0}
+.rc .trail li+li:before{content:"/";color:#888;margin-right:12px}
+.rc .trail a:hover,.rc .trail a:focus-visible,.rc .prose a:hover{color:var(--gold)}
+.rc .trail [hreflang]{border:1px solid var(--line);border-radius:2em;padding:8px 14px;color:white}
+.rc .lede p{max-width:39ch}
+.rc .product-intro>.actions{margin-top:28px;gap:12px 26px}
+.rc .product-intro .btn,.rc .rc-end .btn{background:var(--gold);max-width:100%;width:fit-content}
+.rc .btn:hover{background:#fff}
+.rc #features{padding-top:clamp(16px,2vw,38px)}
+.rc .rc-end{border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:20px 36px;align-items:center;justify-content:space-between;margin-top:54px;padding-top:38px}
+.rc .rc-end p{font-size:18px;max-width:43ch}
+.rc .guide .prose{margin-inline:auto;max-width:740px}
+.rc .guide h1{font-size:clamp(40px,5vw,74px);line-height:1.04;letter-spacing:-.05em;margin:18px 0 26px;text-wrap:balance}
+.rc .guide .byline{font:500 12px/1.5 var(--mono);color:var(--gold);letter-spacing:.045em}
+.rc .guide h2{line-height:1.18;text-wrap:balance}
+.rc .guide li::marker{color:var(--gold);font-weight:600}
+.rc .guide li{padding-left:.35em}
+.rc .guide strong{color:white;font-weight:600}
+.rc .table-scroll{overflow:auto;margin:38px 0;color:#e9e8e4;font-size:.92em}
+.rc .table-scroll:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.rc table{width:100%; border-collapse:collapse;text-align:left}
+.rc caption{text-align:left;color:var(--gold);font-weight:560;margin-bottom:15px}
+.rc th,.rc td{font-weight:440;padding:14px 10px;vertical-align:top;overflow-wrap:normal}
+.rc tr{border-bottom:1px solid var(--line)}
+.rc thead{background:#262421}
+.rc th{color:#fff;font-weight:600}
+.rc .guide .rc-end a{width:fit-content;color:var(--gold);text-decoration:none}
+.rc:lang(zh-Hans){font-family:Archivo,"PingFang SC","Microsoft YaHei",sans-serif}
+.rc:lang(zh-Hans) .guide h1,.rc:lang(zh-Hans) .guide h2,.rc:lang(zh-Hans) .section h2,.rc:lang(zh-Hans) .section h3{line-height:1.32;letter-spacing:0}
+.rc:lang(zh-Hans) p,.rc:lang(zh-Hans) .prose li{line-height:1.76;letter-spacing:0}
+.rc:lang(zh-Hans) .lede p{line-height:1.4;max-width:23em}
+.rc .rc-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:48px 4%;margin-top:42px}
+.rc .rc-grid img{border-radius:12% / 6%;border:1px solid var(--line)}
+.rc .rc-grid h3{margin:22px 0 10px;font-size:clamp(21px,1.6vw,29px)}
+.rc .rc-grid p{font-size:16px}
+@media(max-width:910px){.rc .rc-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 7%}}
+@media(max-width:600px){
+  .rc .trail{gap:12px;font-size:14px}
+  .rc .trail [hreflang]{font-size:13px;padding:7px 11px}
+  .rc .trail ol{gap:5px}
+  .rc .trail li+li:before{margin-right:5px}
+  .rc .btn,.rc .inline{max-width:100%;font-size:15px;gap:8px}
+  .rc .btn{padding:13px 17px}
+  .rc .table-scroll table{min-width:470px}
+  .rc .guide .large-copy{font-size:1.13em}
+  .rc .rc-end{margin-top:36px;padding-top:28px}
+  .rc .rc-grid h3{font-size:19px}
+  .rc .rc-grid p{font-size:15px}
+}
+@media(max-width:380px){.rc .rc-grid{grid-template-columns:1fr}.rc .rc-grid img{width:76%;margin:auto}}
+@media(scripting:none){.rc .step:has([aria-pressed=false]) p{display:block}}
